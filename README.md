@@ -1,134 +1,193 @@
- <h1 align="center">Hi 👋, I'm Vasantha Leela M</h1>
-<h3 align="center">AI/ML Developer | Generative AI Enthusiast | Building Intelligent Applications</h3>
+ <div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Exploring+Machine+Learning+%26+Deep+Learning;Developing+RAG+%26+GenAI+systems;Turning+ideas+into+real-world+solutions" alt="Typing introduction" />
-</p>
+# Vasantha Leela M
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Vasanthaleela1111-M&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Vasanthaleela1111-M?label=Followers&style=social" alt="GitHub followers" />
-</p>
+### Applied AI Engineer · Intelligent Systems Builder
 
----
+**I turn data, language, and machine learning into useful software.**
 
-## 👩‍💻 About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vasantha-leela-m-3b7009362)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github)](https://github.com/Vasanthaleela1111-M)
 
-- 🎓 B.E. Computer Science and Engineering graduate.
-- 💼 Applications Engineer at Innovatily.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, Deep Learning and Generative AI.
-- 🧠 Building intelligent applications using LLMs, RAG and NLP.
-- 🔍 Interested in solving real-world problems through data and AI.
-- 🚀 Focused on continuous learning, experimentation and building practical products.
+![Header](https://capsule-render.vercel.app/api?type=rect&color=0:101827,50:183B56,100:245B73&height=3)
 
----
+</div>
 
-## 🛠️ Technical Skills
+## The engineer behind the repos
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,php,js,mysql" />
-</p>
+I'm a Computer Science and Engineering graduate working as an **Applications Engineer at Innovatily**.
 
-### AI, Machine Learning & Deep Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
-</p>
+My focus is building practical AI-powered applications — from data preparation and model development to retrieval systems, APIs, and interactive products.
 
-### AI Application Development
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,streamlit" />
-</p>
+- **Interests:** Applied AI, Machine Learning, Deep Learning, NLP, Generative AI and RAG.
+- **Engineering:** Python applications, model integration, retrieval pipelines and data products.
+- **Approach:** Build with purpose, validate with evidence, and keep improving.
 
-### Data, Databases & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,git,github,docker,vscode" />
-</p>
+## My engineering map
 
-**Additional technologies:** LangChain, FAISS, Hugging Face, Qdrant, Neo4j, Pandas, NumPy, OpenCV.
+| Applied AI | Product Engineering |
+|---|---|
+| Machine Learning & model evaluation | Python application development |
+| Deep Learning & Computer Vision | Streamlit and Flask |
+| NLP and text classification | FastAPI |
+| LLM-powered applications | SQL and data workflows |
+| Retrieval-Augmented Generation | Git, GitHub and deployment |
 
----
-
-## 🚀 Featured Projects
+## Selected work
 
 ### 🏭 IndustrialMind AI
-AI-powered industrial knowledge intelligence platform combining document processing, RAG and knowledge graphs.
+**Industrial Knowledge Intelligence Platform**
 
-**Technologies:** Python, Flask, FastAPI, LangChain, Docling, Qdrant, Neo4j.
+Transforms industrial documents into a searchable knowledge system with AI assistance, knowledge graphs, maintenance intelligence and compliance insights.
 
-### 🧠 IntelliContext AI
-A document intelligence assistant that enables users to upload documents and ask context-aware questions using RAG.
+`Python` `LangChain` `Qdrant` `Neo4j` `FastAPI`
 
-**Technologies:** Python, Streamlit, LangChain, Hugging Face, FAISS.
+[Repository](https://github.com/Vasanthaleela1111-M/Industrial-Knowledge-Intelligence) · [Live Application](https://industrial-knowledge-intelligence-7v66.onrender.com/)
 
-### 📝 CodeScribe AI
-An AI-powered developer tool for source-code analysis, code review, documentation generation and README creation.
+---
 
-**Technologies:** React, Node.js, Express, Groq API, GitHub API.
+### 🧩 Intellicontext AI
+**RAG Document Assistant**
 
-### 🤖 Smart Ticket Classification & GenAI
-An intelligent customer-support system that classifies support tickets and generates AI-powered responses.
+A multi-document assistant that processes files, retrieves relevant context through semantic search, and answers questions grounded in uploaded content.
 
-**Technologies:** Python, NLP, Scikit-learn, Hugging Face, Qwen 2.5.
+`Python` `LangChain` `FAISS` `Hugging Face` `Streamlit`
+
+[Repository](https://github.com/Vasanthaleela1111-M/rag-intellicontext-ai)
+
+---
+
+### ✍️ CodeScribe AI
+**AI-Assisted Code Understanding**
+
+A developer tool for analysing source code, identifying potential issues, generating explanations and producing documentation from code.
+
+`JavaScript` `React` `Node.js` `LLM API`
+
+[Repository](https://github.com/Vasanthaleela1111-M/codescribe-ai)
+
+---
+
+### 🎫 Smart Ticket Classification
+**NLP-Powered Support Automation**
+
+Classifies customer support tickets into categories and combines ML predictions with Qwen 2.5 to generate helpful support responses.
+
+`Python` `Scikit-learn` `NLP` `Transformers` `Qwen 2.5`
+
+[Repository](https://github.com/Vasanthaleela1111-M/Smart-Ticket-Classification-GenAI)
+
+---
 
 ### 🚗 CarMarket AI
-An AI-based used-car platform combining resale-price prediction, recommendations and conversational car discovery.
+**Used-Car Intelligence Platform**
 
-**Technologies:** Python, Scikit-learn, Pandas, NumPy, Streamlit.
+Combines resale-price prediction, preference-based recommendations, similarity matching and a conversational car assistant.
 
-### 🐟 Multiclass Fish Image Classification
-A ResNet50-based image classification application supporting 11 fish categories, with an additional unknown-image detection mechanism.
+`Python` `Scikit-learn` `Pandas` `Streamlit`
 
-**Technologies:** TensorFlow, Keras, ResNet50, NumPy, Streamlit, Hugging Face Hub.
+[Repository](https://github.com/Vasanthaleela1111-M/CarMarket-AI)
 
-[Repository](https://github.com/Vasanthaleela1111-M/multiclass-fish-image-classification) · [Live App](https://multiclass-fish-image-classification-0210.streamlit.app/)
+---
+
+### 🐟 Fish Image Classification
+**Deep Learning with Unknown Detection**
+
+Uses ResNet50 to classify 11 fish categories, with a Mahalanobis-distance-based mechanism to flag unsupported images.
+
+`TensorFlow` `Keras` `ResNet50` `NumPy` `Streamlit`
+
+[Repository](https://github.com/Vasanthaleela1111-M/multiclass-fish-image-classification) · [Live Application](https://multiclass-fish-image-classification-0210.streamlit.app/)
+
+---
 
 ### 📚 Audible Insights
-An NLP-powered book recommendation system using content-based filtering, clustering and similarity matching.
+**Intelligent Book Recommendation System**
 
-**Technologies:** Python, TF-IDF, Cosine Similarity, K-Means, Streamlit.
+Uses book metadata and text features to explore content-based, clustering-based and hybrid recommendation approaches.
 
-### ♻️ Garbage Image Classification
-A computer-vision project comparing multiple transfer-learning architectures for waste classification.
+`Python` `NLP` `TF-IDF` `Scikit-learn` `Streamlit`
 
-**Technologies:** Python, PyTorch, OpenCV, Transfer Learning, Streamlit.
-
-### 📊 Olist E-commerce Analytics
-An end-to-end e-commerce analytics project covering data preparation, business analysis and machine-learning-based risk analysis.
-
-**Technologies:** Python, SQL, Pandas, Scikit-learn, JavaScript.
+[Repository](https://github.com/Vasanthaleela1111-M/audible-insights-book-recommendation-system)
 
 ---
 
-## 📊 GitHub Statistics
+### 📊 BrickView
+**Real-Estate Analytics Platform**
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Vasanthaleela1111-M&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vasanthaleela1111-M&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+An interactive analytics dashboard for property listings, sales, agent performance, pricing patterns and buyer financing behaviour.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vasanthaleela1111-M&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+`Python` `SQL` `SQLite` `Pandas` `Plotly` `Streamlit`
+
+[Repository](https://github.com/Vasanthaleela1111-M/BrickView-Real-Estate-Analytics-Platform)
+
+## More work
+
+- [Olist E-Commerce Analytics](https://github.com/Vasanthaleela1111-M/olist-ecommerce-analytics-dashboard) — operational analytics, logistics risk modelling and policy simulation.
+- [Garbage Image Classification](https://github.com/Vasanthaleela1111-M/Garbage-Image-Classification-Using-Transfer-Learning) — transfer-learning experiments for waste classification.
+- [Real Estate Investment Advisor](https://github.com/Vasanthaleela1111-M/Real-Estate-Investment-Advisor) — investment classification and future-price regression.
+- [Aluminium Quality Assurance](https://github.com/Vasanthaleela1111-M/Aluminium-Quality-Assure-Project)
+- [Heart Failure Prediction](https://github.com/Vasanthaleela1111-M/Heart-Failure-Prediction-Accuracy)
+- [Diabetes Prediction](https://github.com/Vasanthaleela1111-M/Diabetes-Prediction-Accuracy)
+- [Gold Prediction](https://github.com/Vasanthaleela1111-M/Gold-Prediction-Chart)
+
+## Technology toolkit
+
+<div align="center">
+
+**Languages & Data**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**AI, ML & Application Development**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**Engineering Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+**Also working with:** LangChain · Hugging Face · FAISS · Qdrant · Neo4j · Pandas · NumPy · Matplotlib · Plotly
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vasanthaleela1111-M&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vasanthaleela1111-M&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Vasanthaleela1111-M&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## What I'm exploring
+
+- Building reliable LLM and RAG applications.
+- Improving model evaluation and deployment workflows.
+- Connecting AI capabilities to real product experiences.
+- Designing systems that are useful, explainable and maintainable.
 
 ---
 
-## 🌐 Connect With Me
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vasantha-leela-m-3b7009362">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Vasanthaleela1111-M">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:vasanthaleela0207@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+### Curiosity → Experiments → Engineering → Impact
 
----
+*Thanks for stopping by. Feel free to explore the repositories and connect.*
 
-<p align="center">
-  <b>💡 Learn continuously. Build intelligently. Create meaningful impact with AI.</b>
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=Vasanthaleela1111-M&style=flat-square&color=245B73&label=PROFILE+VISITS)
+
+</div>
